@@ -1,12 +1,13 @@
 ---
 name: video-editor
-description: Claude Code ile açık kaynak video düzenleme (kayıt → transkript → kesim → ses → altyazı → hareketli grafik → efekt → short'lara bölme → yayın). Kullanıcı video kesmek, altyazı eklemek, reel/short/TikTok yapmak, ses temizlemek, transkript çıkarmak, dikey video (9:16) hazırlamak, ffmpeg, Whisper, Remotion, auto-editor veya bu skill'deki 34 repodan birini istediğinde kullan.
+description: Claude Code ile açık kaynak video düzenleme ve hazır video skill'leri (Vox tarzı açıklayıcı, elle çizim, suluboya klip, Bang Motion, Remotion) (kayıt → transkript → kesim → ses → altyazı → hareketli grafik → efekt → short'lara bölme → yayın). Kullanıcı video kesmek, altyazı eklemek, reel/short/TikTok yapmak, ses temizlemek, transkript çıkarmak, dikey video (9:16) hazırlamak, ffmpeg, Whisper, Remotion, auto-editor veya bu skill'deki 34 repodan birini istediğinde kullan.
 ---
 
 # Claude Video Editör Haritası
 
 Kaynak: @shwetacreates "The Ultimate Claude Video Editor Map" (34 ücretsiz GitHub reposu + profesyonel editör hileleri).
 Repoların doğrulanmış adresleri, yıldızları ve lisansları: [repos.md](repos.md).
+Açıklayıcı video, müzik klibi, hareketli grafik ve "AI slop görünümünü" düzelten 6 hazır Claude skill'i: [ai-slop-skills.md](ai-slop-skills.md).
 
 ## Claude nasıl düzenler
 **PROMPT** (tek cümle) → **PLAN** (senaryo + çekim listesi) → **BUILD** (ffmpeg + HTML/Remotion) → **CHECK** (önce kareler/stills, sonra render).
